@@ -1,0 +1,36 @@
+# =============================================================================
+# config.yaml - Plantilla de configuración para el modo daemon
+# =============================================================================
+
+global:
+  output_dir: "./grabaciones"
+  default_quality: "best"
+  check_interval_seconds: 60        # cada cuánto se revisa si un canal entró en vivo
+  reconnect_wait_seconds: 20        # espera entre reintentos tras una caída
+  max_reconnect_attempts: 30        # intentos máximos de reconexión antes de dar por terminada la sesión
+  min_free_gb: 5.0                  # espacio mínimo libre en disco para seguir grabando
+
+notifications:
+  enabled: true
+  discord_webhook_url: ""           # ej: https://discord.com/api/webhooks/XXX/YYY
+  telegram_bot_token: ""            # token del bot (via @BotFather)
+  telegram_chat_id: ""              # chat_id destino
+
+channels:
+  - platform: twitch
+    channel: ohnepixel
+    quality: best
+    capture_chat: true
+    embed_chat: true
+
+  - platform: kick
+    channel: xqc
+    quality: best
+    capture_chat: true
+    embed_chat: true
+
+  # Agrega tantos canales como necesites monitorear en paralelo:
+  # - platform: twitch
+  #   channel: otro_canal
+  #   quality: "720p60"
+  #   capture_chat: false

@@ -1,0 +1,13 @@
+# Entorno virtual de Python
+venv/
+
+# Carpeta de salida donde el script guarda las grabaciones
+grabaciones/
+
+# Archivos de Python compilados
+__pycache__/
+*.pyc
+
+# Archivos de configuración con datos sensibles (si copias config.yaml
+# con tus webhooks reales, puedes ignorarlo y versionar solo un ejemplo)
+# config.yaml
